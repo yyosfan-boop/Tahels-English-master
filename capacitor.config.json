@@ -1,0 +1,6 @@
+{
+  "appId": "com.wordmaster.english",
+  "appName": "WORD MASTER",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
